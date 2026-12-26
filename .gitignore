@@ -1,0 +1,5 @@
+# Documentation only: nothing of the game, no builds, no source
+*
+!*/
+!*.md
+!.gitignore

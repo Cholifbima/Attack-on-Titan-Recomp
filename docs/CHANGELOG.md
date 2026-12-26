@@ -1,0 +1,57 @@
+# Changelog
+
+Build numbers are in brackets; the app shows them in the settings and in reports. Lines marked *unconfirmed* passed our tests on a PC but nobody has
+confirmed them on the phones concerned.
+
+## 0.7
+
+**(73)** 2026-12-26
+- Fixed: the game closed while aiming a cannon in first person.
+- One press gets you off a cannon. It no longer has to be held.
+- New step *Maximum* for the building detail distance.
+- *Unconfirmed on a phone.*
+
+**(72)** 2026-12-26
+- Tapping a title or an empty row in a menu no longer sends the selection running through the list.
+- Taps in the equipment and development screens reach the row you tapped.
+- Swipe beside the list to turn the character.
+- A warning when a custom driver known to be slow is used on a Mali-G52.
+
+**(71)** 2026-12-26
+- Gamepads: numbered buttons, unusual axes and unknown keys are understood, and a panel lets you set up each button.
+
+**(70)** 2026-12-26
+- Less work per pixel on Snapdragon. *Gain not measured yet.*
+
+**(68, 69)** 2026-12-26
+- The nape, arms and legs buttons are back as the default way to aim.
+
+**(66, 67)** 2026-12-26
+- PowerVR: a change for the black flicker and the freezes of up to 40 seconds. *Unconfirmed.*
+
+**(63-65)** 2026-12-25
+- Builds 50 to 62 were shipped with slow, measuring versions of the game code by mistake. Normal speed again.
+
+## 0.6 (46-62)
+
+- Three ways to aim at a Titan's nape, arms or legs.
+- Mods: 3D models can be exported to Blender and imported again.
+- DLC and mod screens.
+- Lighter sharpening: 7 ms down to 1.2 ms per frame on an Adreno 710.
+- First person: no more white flashes near the ground, and your own back is no longer in view when walking backwards.
+- HUD stays sharp when the 3D resolution is below 100 %.
+
+## 0.5 (38-45)
+
+- First version for testers.
+- First person view.
+- Saves from a PS Vita.
+- Custom GPU drivers.
+- Choose who leaves when the squad is full.
+- Runs on older processors (Cortex-A53, A73).
+- Flat, wrong world colours on older Adreno drivers fixed.
+- Touch delay cut from about 90 to 50 ms on the test PC.
+
+## Before 0.5
+
+Private builds. The first one that reached a battle ran at 30-44 FPS and could freeze after a mission.
