@@ -9,6 +9,7 @@ confirmed them on the phones concerned.
 - Fixed: a long line from Mikasa's scarf to a fixed place on the map, in the outfit without a jacket.
 - Cloth, and a few effects, are calculated more exactly.
 - *Settings > Screen > Check*: look for an update while the game is open. It is downloaded and installed from there.
+- Bug reports are your choice now: the game asks once at the main menu. Off unless you say yes.
 - The setting for HD textures is gone until there is a pack for it.
 - *Unconfirmed on a phone.*
 

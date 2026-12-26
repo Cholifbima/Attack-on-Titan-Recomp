@@ -100,7 +100,7 @@ Median FPS saat battle, dari laporan penguji versi 0.5 sampai 0.7:
 
 [Kontrol](docs/CONTROLS.md) · [Pengaturan](docs/SETTINGS.md) · [Kompatibilitas](docs/COMPATIBILITY.md) · [Kalau ada masalah](docs/TROUBLESHOOTING.md) · [Bikin mod](docs/MODS.md) (ada bahasa Indonesianya) · [Catatan porting](docs/PORTING-NOTES.md) · [Catatan versi](docs/CHANGELOG.md) · [Privasi](PRIVACY.md)
 
-**Lapor bug:** pakai tombol kumbang di dalam game, log-nya ikut terkirim. Kalau gamenya tidak bisa dibuka sama sekali, [buat issue](../../issues/new/choose) dengan tipe HP dan versi aplikasinya.
+**Lapor bug:** nyalakan *Pengaturan > Layar > Lapor bug*, lalu pakai tombol kumbang di dalam game. Log-nya ikut terkirim. Kalau gamenya tidak bisa dibuka sama sekali, [buat issue](../../issues/new/choose) dengan tipe HP dan versi aplikasinya.
 
 ## Kredit
 

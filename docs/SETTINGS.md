@@ -34,4 +34,4 @@ anything else.
 
 ## Bug reports
 
-While "Bug report" is on, crashes and freezes are sent on their own, with the game log, the phone model and the settings. Turn it off and nothing is sent.
+The game asks once, at the main menu, whether you want this. Change it any time with "Bug report" under Screen. While it is on, you have the beetle button, and crashes and freezes are sent on their own, with the game log, the phone model and the settings. Turn it off and nothing is sent.

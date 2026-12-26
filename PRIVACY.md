@@ -5,8 +5,11 @@ The app uses the internet for two things: looking for a newer version, and bug r
 **Updates.** At each start, and when you press *Check* in the settings, the app reads one small file from this repository. If you choose to update, the
 APK is downloaded from GitHub. GitHub sees your IP address, as any website does. Nothing about you or your phone is sent.
 
-**Bug reports are on by default.** Turn them off in *Settings > Screen > Bug report*, and nothing is sent. While they are on, a report is sent when you
-press *Send*, and also by itself after a crash, a freeze, or when Android closed the game for lack of memory.
+**Bug reports are off by default.** The game asks once, at the main menu, and nothing is sent unless you say yes.
+You can change it any time in *Settings > Screen > Bug report*. While they are on, a report is sent when
+you press *Send*, and also by itself after a crash, a freeze, or when Android closed the game for lack of memory.
+
+(Up to version 0.7 they were on by default.)
 
 A report contains:
 

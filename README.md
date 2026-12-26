@@ -116,11 +116,11 @@ The most interesting problems on the way, and how they were found, are in the [p
 | [Mods](docs/MODS.md) | Make and share your own |
 | [Porting notes](docs/PORTING-NOTES.md) | Bugs worth reading about |
 | [Changelog](docs/CHANGELOG.md) | Every build |
-| [Privacy](PRIVACY.md) | What a bug report contains, and how to turn it off |
+| [Privacy](PRIVACY.md) | What a bug report contains. They are off until you turn them on |
 
 ## Reporting a bug
 
-Use the beetle button in the game: it sends the log along with your words. If the game does not start at all, [open an issue](../../issues/new/choose) with your phone model and the app version.
+Turn on *Settings > Screen > Bug report*, then use the beetle button in the game: it sends the log along with your words. If the game does not start at all, [open an issue](../../issues/new/choose) with your phone model and the app version.
 
 ## Credits
 
