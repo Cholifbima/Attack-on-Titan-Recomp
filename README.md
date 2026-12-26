@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download 1.0</b></a> ·
+  <a href="../../releases/latest"><b>Download</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
   <a href="#tested-phones"><b>Tested phones</b></a> ·
   <a href="docs/MODS.md"><b>Make a mod</b></a> ·

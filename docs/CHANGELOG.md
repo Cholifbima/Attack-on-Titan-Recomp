@@ -5,6 +5,9 @@ confirmed them on the phones concerned.
 
 ## 1.0
 
+**1.0.1 (78)** 2026-12-26
+- While an update is being installed the game cannot be started. Before, it could, and was then closed in the middle of play. *Unconfirmed on a phone.*
+
 **(77)** 2026-12-26
 - Fixed: a long line from Mikasa's scarf to a fixed place on the map, in the outfit without a jacket.
 - Cloth, and a few effects, are calculated more exactly.

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Unduh 1.0</b></a> ·
+  <a href="../../releases/latest"><b>Unduh</b></a> ·
   <a href="#cara-main"><b>Cara main</b></a> ·
   <a href="#hp-yang-sudah-dites"><b>HP yang sudah dites</b></a> ·
   <a href="docs/MODS.md"><b>Bikin mod</b></a> ·
