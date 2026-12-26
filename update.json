@@ -1,26 +1,28 @@
 {
- "version": "1.0",
- "code": 77,
- "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0-77/AOT-Recomp-1.0-77.apk",
- "size": 28507352,
- "sha256": "e23cec068fc4e3368398d77025e054d4dc528784d417ad14cd50aa7e9889c4e6",
+ "version": "1.0.0",
+ "code": 79,
+ "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.0/AOT-Recomp-1.0.0.apk",
+ "size": 28507720,
+ "sha256": "00b7b93b11a518b9c60e9acf22e42a3068313d20237ccf2c31bdf9042aab967e",
  "notes": [
   {
-   "code": 77,
-   "version": "1.0",
+   "code": 79,
+   "version": "1.0.0",
    "id": [
-    "Versi 1.0. Terima kasih untuk semua yang sudah mengirim laporan!",
+    "Versi 1.0.0. Terima kasih untuk semua yang sudah mengirim laporan!",
     "Tali panjang dari syal Mikasa (baju tanpa jaket) sudah hilang.",
     "Pengaturan > Layar: tombol Cek update. Versi baru diunduh dan dipasang langsung dari dalam game.",
     "Kain dan beberapa efek dihitung lebih tepat, sama seperti di PS Vita.",
-    "Laporan bug sekarang pilihanmu: game bertanya sekali di menu utama, dan mati kalau kamu tidak mau."
+    "Laporan bug sekarang pilihanmu: game bertanya sekali di menu utama, dan mati kalau kamu tidak mau.",
+    "Saat update sedang dipasang, game tidak bisa dibuka dulu, supaya tidak tertutup di tengah permainan."
    ],
    "en": [
-    "Version 1.0. Thank you to everyone who sent a report!",
+    "Version 1.0.0. Thank you to everyone who sent a report!",
     "The long line from Mikasa's scarf (outfit without a jacket) is gone.",
     "Settings > Screen: a Check button for updates. New versions are downloaded and installed from inside the game.",
     "Cloth and a few effects are calculated more exactly, as on the PS Vita.",
-    "Bug reports are now your choice: the game asks once at the main menu, and they stay off if you say no."
+    "Bug reports are now your choice: the game asks once at the main menu, and they stay off if you say no.",
+    "While an update is being installed the game cannot be started, so it is not closed in the middle of play."
    ]
   },
   {
