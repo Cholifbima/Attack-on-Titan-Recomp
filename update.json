@@ -1,10 +1,40 @@
 {
- "version": "0.7",
- "code": 75,
- "apk": "",
- "size": 0,
- "sha256": "",
+ "version": "1.0",
+ "code": 77,
+ "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0-77/AOT-Recomp-1.0-77.apk",
+ "size": 28507352,
+ "sha256": "e23cec068fc4e3368398d77025e054d4dc528784d417ad14cd50aa7e9889c4e6",
  "notes": [
+  {
+   "code": 77,
+   "version": "1.0",
+   "id": [
+    "Versi 1.0. Terima kasih untuk semua yang sudah mengirim laporan!",
+    "Tali panjang dari syal Mikasa (baju tanpa jaket) sudah hilang.",
+    "Pengaturan > Layar: tombol Cek update. Versi baru diunduh dan dipasang langsung dari dalam game.",
+    "Kain dan beberapa efek dihitung lebih tepat, sama seperti di PS Vita.",
+    "Laporan bug sekarang pilihanmu: game bertanya sekali di menu utama, dan mati kalau kamu tidak mau."
+   ],
+   "en": [
+    "Version 1.0. Thank you to everyone who sent a report!",
+    "The long line from Mikasa's scarf (outfit without a jacket) is gone.",
+    "Settings > Screen: a Check button for updates. New versions are downloaded and installed from inside the game.",
+    "Cloth and a few effects are calculated more exactly, as on the PS Vita.",
+    "Bug reports are now your choice: the game asks once at the main menu, and they stay off if you say no."
+   ]
+  },
+  {
+   "code": 76,
+   "version": "0.7",
+   "id": [
+    "Kerja prosesor dikurangi lagi: gerak musuh dan kawan, suara, dan penyiapan gambar. Grafis tetap sama.",
+    "Kedipan layar pengecekan pembaruan saat game dibuka sudah dihilangkan."
+   ],
+   "en": [
+    "Less work for the processor again: the moves of enemies and allies, the sound and the preparation of the picture. The graphics stay the same.",
+    "The flash of the update check when the game starts is gone."
+   ]
+  },
   {
    "code": 75,
    "version": "0.7",
