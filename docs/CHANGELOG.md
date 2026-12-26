@@ -3,13 +3,14 @@
 Build numbers are in brackets; the app shows them in the settings and in reports. Lines marked *unconfirmed* passed our tests on a PC but nobody has
 confirmed them on the phones concerned.
 
-## 1.0
+## 1.0.0
 
-**(77)** 2026-12-26
+**(79)** 2026-12-26
 - Fixed: a long line from Mikasa's scarf to a fixed place on the map, in the outfit without a jacket.
 - Cloth, and a few effects, are calculated more exactly.
 - *Settings > Screen > Check*: look for an update while the game is open. It is downloaded and installed from there.
 - Bug reports are your choice now: the game asks once at the main menu. Off unless you say yes.
+- While an update is being installed the game cannot be started, so it is not closed in the middle of play.
 - The setting for HD textures is gone until there is a pack for it.
 - *Unconfirmed on a phone.*
 
