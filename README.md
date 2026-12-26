@@ -25,6 +25,16 @@
 
 ---
 
+## What runs natively
+
+All of the game's own code runs as native ARM64 code. Nothing is interpreted or translated while you play.
+
+<p align="center">
+  <img src="media/native-en.png" width="100%" alt="All 24,428 functions of the game's program are compiled for ARM64. 481 of the 586 system calls the game knows are answered by native code.">
+</p>
+
+This is static recompilation: the game's code was translated by a tool, not rewritten by hand. Of the 105 system calls left empty, 95 belong to online features. PSN does not work in this port, and some of the online calls counted as answered only reply "done".
+
 ## Screenshots
 
 <p align="center">

@@ -25,6 +25,16 @@
 
 ---
 
+## Apa saja yang native
+
+Semua kode gamenya berjalan sebagai kode ARM64 native. Tidak ada yang diterjemahkan selagi kamu main.
+
+<p align="center">
+  <img src="media/native-id.png" width="100%" alt="Semua 24.428 fungsi program game dikompilasi untuk ARM64. 481 dari 586 panggilan sistem yang dikenal game dijawab kode native.">
+</p>
+
+Ini namanya static recompilation: kode gamenya diterjemahkan oleh alat, bukan ditulis ulang dengan tangan. Dari 105 panggilan sistem yang dibiarkan kosong, 95 milik fitur online. PSN tidak jalan di port ini, dan sebagian panggilan online yang dihitung dijawab hanya membalas "selesai".
+
 ## Gambar
 
 <p align="center">
@@ -95,6 +105,10 @@ Median FPS saat battle, dari laporan penguji versi 0.5 sampai 0.7:
 - HP dengan PowerVR masih lambat. Perbaikan untuk macet dan kedip hitamnya sudah masuk, tapi belum ada penguji yang memastikan.
 - HP jadi hangat di 60 FPS. Batas 30 FPS paling membantu.
 - Perbaikan terbaru dicek di PC dan di sedikit HP. Yang belum dipastikan ditandai di [catatan versi](docs/CHANGELOG.md).
+
+## Cara kerjanya
+
+Kode ARM Vita diterjemahkan ke C sekali saja, di PC, lalu dikompilasi untuk HP. File, thread, suara, dan grafis konsolnya dijawab oleh lapisan di bawahnya, dan 2.722 program shadernya sudah diterjemahkan dulu ke format Vulkan. Kontrol sentuh, pengaturan, dan alat mod dibuat baru untuk HP.
 
 ## Panduan dan bantuan
 

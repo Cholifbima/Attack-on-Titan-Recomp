@@ -3,5 +3,6 @@
 !*/
 !*.md
 !media/*.jpg
+!media/*.png
 !.gitignore
 !update.json
