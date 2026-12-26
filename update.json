@@ -1,10 +1,24 @@
 {
  "version": "0.7",
- "code": 74,
+ "code": 75,
  "apk": "",
  "size": 0,
  "sha256": "",
  "notes": [
+  {
+   "code": 75,
+   "version": "0.7",
+   "id": [
+    "Lebih ringan saat bertarung: gerak musuh dan kawan dihitung jauh lebih hemat, begitu juga suara. Grafis tetap sama.",
+    "Tiga DLC cerita sekarang berbahasa Indonesia, dari daftar misi sampai perintah di medan tempur.",
+    "Sebelum instalasi pertama kamu memilih bahasa: Indonesia atau Inggris. Bisa diganti nanti di pengaturan."
+   ],
+   "en": [
+    "Lighter in battle: the moves of enemies and allies take far less computing, and so does the sound. The graphics stay the same.",
+    "The three story DLC are now in Indonesian too, from the mission list to the orders on the battlefield.",
+    "Before the first installation you choose the language: Indonesian or English. It can be changed later in the settings."
+   ]
+  },
   {
    "code": 74,
    "version": "0.7",

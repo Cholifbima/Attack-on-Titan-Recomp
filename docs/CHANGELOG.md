@@ -5,6 +5,13 @@ confirmed them on the phones concerned.
 
 ## 0.7
 
+**(75)** 2026-12-26
+- Less processor work in battle: the path search of Titans and allies looks at a few dozen places per step instead of about two thousand, with the
+  same result. The sound is cheaper too. Graphics are unchanged. *Gain not measured on a phone yet.*
+- The three story DLC are now in Indonesian as well.
+- The app asks for the language, Indonesian or English, before the first installation. The installer itself is now in both languages.
+- *Unconfirmed on a phone.*
+
 **(74)** 2026-12-26
 - Updates from inside the game: at the start the app asks this repository for a newer build, shows what is new, and downloads and installs it if you
   agree. The notes are shown once more after the update.

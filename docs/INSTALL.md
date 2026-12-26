@@ -11,7 +11,7 @@ load from any region.)
    - a `.pkg` together with the licence file from your own Vita.
 
    `.rar` and `.7z` do not work. Unpack them first.
-3. Open the app and allow file access. It reads the game file and stores your progress.
+3. Open the app, choose the language (from build 75 on; you can change it later in the settings) and allow file access. It reads the game file and stores your progress.
 4. Tap your file in the list. Leave the screen open while it unpacks. If it is interrupted, start it again.
 5. When it is done you may delete the original file.
 6. Press Play. The first start takes a little longer, because the shaders are prepared for your GPU. Later starts are quick.
