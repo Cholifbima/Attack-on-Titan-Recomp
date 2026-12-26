@@ -1,0 +1,33 @@
+{
+ "version": "0.7",
+ "code": 74,
+ "apk": "",
+ "size": 0,
+ "sha256": "",
+ "notes": [
+  {
+   "code": 74,
+   "version": "0.7",
+   "id": [
+    "Update sekarang bisa langsung dari dalam game: ada ringkasannya, diunduh, lalu dipasang.",
+    "Ikon penanda di layar tidak kedap-kedip lagi.",
+    "Suara lebih jernih, tidak kasar di nada tinggi, dan lebih tahan patah-patah.",
+    "HP dengan 2 inti kencang sekarang memakai intinya dengan lebih baik.",
+    "Kalau resolusi 3D terlalu berat untuk GPU HP-mu, game memberi tahu dan bisa menurunkannya.",
+    "Panduan mod baru yang jauh lebih gampang, dengan tombol salin prompt AI untuk gambar dan model 3D.",
+    "Save dari PS Vita atau Vita3K bisa dimuat langsung dari foldernya, asal sudah didekripsi.",
+    "Folder game sekarang bernama Attack on Titan Recomp. Isinya ikut pindah sendiri."
+   ],
+   "en": [
+    "Updates now come from inside the game: with a summary, downloaded and installed.",
+    "The marker icons on the screen no longer flicker.",
+    "Clearer sound, not harsh in the high notes any more, and less likely to break up.",
+    "Phones with 2 fast cores now make better use of them.",
+    "If the 3D resolution is too heavy for your phone's GPU, the game says so and can lower it.",
+    "A new, much easier mod guide, with buttons that copy AI prompts for pictures and 3D models.",
+    "Saves from a PS Vita or Vita3K can be loaded straight from their folder, if they are decrypted.",
+    "The game folder is now called Attack on Titan Recomp. Its contents move along by themselves."
+   ]
+  }
+ ]
+}

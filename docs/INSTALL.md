@@ -23,10 +23,22 @@ Free space: about 3 GB for the unpacked game, on top of the file you copied over
 Settings > Screen > **Load a PS Vita save**. It takes a `.zip` of the save folder, or the file `app0000.dat`. The save you had is kept, and you can
 switch back to it in the same place.
 
+**Load a save folder**, in the row below it, takes the folder itself, from a Vita or from Vita3K. Two things to know:
+
+- The save must be decrypted. On a Vita, open the save's folder with *Open decrypted* in VitaShell and copy it from there.
+- Android does not let you pick a folder inside `Android/data`. If Vita3K keeps its saves there, copy the folder somewhere else first, for example to
+  `Download`.
+
 ## DLC
 
 Settings > DLC. Add your own DLC as `.zip` or `.pkg`; several at once is fine. It becomes active after the game is reopened.
 
 ## Updating
 
-Install the new APK over the old one. Game data, saves, layouts and mods stay. Do not uninstall first.
+From build 74 on the app looks for updates by itself when it starts. Choose *Update* and it downloads and installs the new build, or *Later* to play
+first. Android asks once for permission to install.
+
+By hand: install the new APK over the old one. Game data, saves, layouts and mods stay. Do not uninstall first.
+
+The game lives in the folder `Attack on Titan Recomp` of your storage. Builds before 74 called it `AOT_PCSE00812`; it is renamed at the first start,
+nothing is copied again.

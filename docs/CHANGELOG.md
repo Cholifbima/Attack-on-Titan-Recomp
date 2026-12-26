@@ -5,6 +5,18 @@ confirmed them on the phones concerned.
 
 ## 0.7
 
+**(74)** 2026-12-26
+- Updates from inside the game: at the start the app asks this repository for a newer build, shows what is new, and downloads and installs it if you
+  agree. The notes are shown once more after the update.
+- Marker icons no longer flicker when the processor is busy.
+- Sound: a better sample rate conversion (noise from high tones is about 40 dB lower), a limiter that does not distort, and more reserve against gaps.
+- Phones with only two fast cores now keep the game's heavy threads on them. *Gain not measured yet.*
+- The app says so when the 3D resolution is above what a Mali-G52 or similar chip can carry.
+- A new mod guide in small steps, with buttons that copy the prompts for an AI.
+- Saves can be loaded from a folder as well (PS Vita or Vita3K, decrypted).
+- The game folder is called `Attack on Titan Recomp`. The old one is renamed at the first start, with everything in it.
+- *Unconfirmed on a phone.*
+
 **(73)** 2026-12-26
 - Fixed: the game closed while aiming a cannon in first person.
 - One press gets you off a cannon. It no longer has to be held.
