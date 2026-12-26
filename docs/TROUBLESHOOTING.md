@@ -30,5 +30,5 @@ Open the gamepad panel and press its buttons one by one. If nothing arrives ther
 ### DLC does not show
 The game looks for DLC only while starting. Close it completely and open it again.
 
-### The scarf or a cloak hangs down to the ground
-Seen once, after changing the outfit of Mikasa. We could not make it happen again. If it happens to you, report it and name the outfit.
+### A line from Mikasa's scarf
+Fixed in 1.0. If you still see one, report it and name the outfit.

@@ -22,7 +22,6 @@ The bar "Load on the phone" gives an estimate while you change them.
 | Building detail distance | Default, far, very far, maximum. By default the game swaps buildings for plain blocks at 80-100 m |
 | Smooth edges | Anti-aliasing for the 3D picture. Text is not touched |
 | Image scaling | How the picture is enlarged to your screen |
-| HD textures | Needs a separate pack |
 | Picture repair | Only if colours or surfaces look broken. Slower. Try way 1, then way 2 |
 | Custom driver | AdrenoTools zips, for example Turnip |
 | Screen size | *Original* keeps the Vita's shape with black bars, *Full* uses the whole screen |

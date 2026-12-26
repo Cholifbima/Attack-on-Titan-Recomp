@@ -3,7 +3,20 @@
 Build numbers are in brackets; the app shows them in the settings and in reports. Lines marked *unconfirmed* passed our tests on a PC but nobody has
 confirmed them on the phones concerned.
 
+## 1.0
+
+**(77)** 2026-12-26
+- Fixed: a long line from Mikasa's scarf to a fixed place on the map, in the outfit without a jacket.
+- Cloth, and a few effects, are calculated more exactly.
+- *Settings > Screen > Check*: look for an update while the game is open. It is downloaded and installed from there.
+- The setting for HD textures is gone until there is a pack for it.
+- *Unconfirmed on a phone.*
+
 ## 0.7
+
+**(76)** 2026-12-26
+- Less work for the processor again: Titans and allies, sound, preparing the picture. Graphics are unchanged. *Gain not measured.*
+- The flash of the update check at the start is gone. *Unconfirmed on a phone.*
 
 **(75)** 2026-12-26
 - Less processor work in battle: the path search of Titans and allies looks at a few dozen places per step instead of about two thousand, with the

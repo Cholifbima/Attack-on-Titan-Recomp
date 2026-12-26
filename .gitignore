@@ -1,6 +1,7 @@
-# Documentation only: nothing of the game, no builds, no source
+# Documentation and its pictures only: no game files, no builds, no source
 *
 !*/
 !*.md
+!media/*.jpg
 !.gitignore
 !update.json

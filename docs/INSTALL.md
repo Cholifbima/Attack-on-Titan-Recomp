@@ -37,6 +37,9 @@ Settings > DLC. Add your own DLC as `.zip` or `.pkg`; several at once is fine. I
 
 From build 74 on the app looks for updates by itself when it starts. Choose *Update* and it downloads and installs the new build, or *Later* to play
 first. Android asks once for permission to install.
+From 1.0 on you can also press *Settings > Screen > Check* while the game is open; the game closes for it, so save first.
+
+Builds before 74 cannot update themselves: install 1.0 by hand once.
 
 By hand: install the new APK over the old one. Game data, saves, layouts and mods stay. Do not uninstall first.
 
