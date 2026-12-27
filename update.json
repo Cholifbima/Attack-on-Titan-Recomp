@@ -1,10 +1,26 @@
 {
  "version": "1.0.0",
- "code": 80,
+ "code": 81,
  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/update-helper/AOT-Recomp-update-helper.apk",
- "size": 28628175,
- "sha256": "67772c9cab689bbd1e7f9a3a3e77d7282dd2a3845bcae08e08c6f1a34ad28fed",
+ "size": 28642603,
+ "sha256": "b43e78eacbca15dea0126747a40cb22b2b1de28e48184a3b42291e7f475d0048",
  "notes": [
+  {
+   "code": 81,
+   "version": "1.0.0",
+   "id": [
+    "Tombol item di battle: satu usapan pindah satu item, tidak berputar terus lagi.",
+    "Tahan tombol item untuk membuka roda pilihan, geser ke item yang dimau, lalu lepas. Ketuk tetap langsung memakai.",
+    "Mod: semua model sekarang bisa diekspor dan diimpor sebagai GLB, termasuk bilah, sarung, ODM Gear, dan kuda.",
+    "Mod gambar untuk kuda dan prajurit sekarang juga kelihatan di battle."
+   ],
+   "en": [
+    "Item button in battle: one swipe moves one item, it no longer runs through all of them.",
+    "Hold the item button to open a wheel, slide to the item you want and let go. A tap still uses the item.",
+    "Mods: every model can now be exported and imported as GLB, blades, scabbards, ODM gear and horses included.",
+    "Picture mods for horses and soldiers now also show in battle."
+   ]
+  },
   {
    "code": 80,
    "version": "1.0.0",
@@ -52,9 +68,9 @@
  ],
  "baru": {
   "version": "1.0.0",
-  "code": 80,
+  "code": 81,
   "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.0/AOT-Recomp-1.0.0.apk",
-  "size": 28628163,
-  "sha256": "ac264b9795d4de2d9c077ef7f9c0e0706efa3fe9f14fcd0980c5003a91aef13e"
+  "size": 28642591,
+  "sha256": "c074b7d9b78fc92caa959ae1e79477fe7f97eb3ec8e5c6d82ca7108ca0e5e33d"
  }
 }
