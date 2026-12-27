@@ -2,7 +2,8 @@
 
 The app uses the internet for two things: looking for a newer version, and bug reports.
 
-**Updates.** At each start, and when you press *Check* in the settings, the app reads one small file from this repository. If you choose to update, the
+**Updates.** At each start, and when you press *Check* in the settings, the app reads one small file from
+[GitHub](https://github.com/Cholifbima/Attack-on-Titan-Recomp/blob/main/update.json). If you choose to update, the
 APK is downloaded from GitHub. GitHub sees your IP address, as any website does. Nothing about you or your phone is sent.
 
 **Bug reports are off by default.** The game asks once, at the main menu, and nothing is sent unless you say yes.

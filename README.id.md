@@ -72,7 +72,7 @@ Ini namanya static recompilation: kode gamenya diterjemahkan oleh alat, bukan di
 ## Cara main
 
 1. Unduh APK dari [Releases](../../releases/latest), lalu pasang.
-2. Taruh file game milikmu di folder `Download` HP: `.zip` berisi game yang sudah dibuka, atau `.pkg` bersama file lisensi dari Vita-mu.
+2. Taruh file game milikmu di folder `Download` HP: `.zip` berisi game yang sudah dibuka, atau `.pkg` bersama `work.bin` dari Vita-mu.
 3. Buka aplikasinya, pilih bahasa, dan izinkan akses file.
 4. Ketuk file gamenya dan biarkan layar terbuka selama dibongkar. Setelah itu tekan **Main**.
 

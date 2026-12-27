@@ -104,7 +104,7 @@ Median frame rate in battle, from reports sent by testers of versions 0.5 to 0.7
 **Known issues**
 - PowerVR phones are slow. Fixes for their freezes and black flicker are in, but no tester has confirmed them yet.
 - Phones get warm at 60 FPS. The 30 FPS limit helps most.
-- The newest fixes were checked on a PC and on few phones. The [changelog](docs/CHANGELOG.md) marks what is unconfirmed.
+- The newest fixes were checked on a PC and on few phones. The [changelog](docs/CHANGELOG.md) says what is unconfirmed.
 
 The full list is in [Compatibility](docs/COMPATIBILITY.md).
 
@@ -125,7 +125,7 @@ The most interesting problems on the way, and how they were found, are in the [p
 | [Troubleshooting](docs/TROUBLESHOOTING.md) | When something goes wrong |
 | [Mods](docs/MODS.md) | Make and share your own |
 | [Porting notes](docs/PORTING-NOTES.md) | Bugs worth reading about |
-| [Changelog](docs/CHANGELOG.md) | Every build |
+| [Changelog](docs/CHANGELOG.md) | What is in each version |
 | [Privacy](PRIVACY.md) | What a bug report contains. They are off until you turn them on |
 
 ## Reporting a bug

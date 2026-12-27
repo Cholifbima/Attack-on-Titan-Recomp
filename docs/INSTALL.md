@@ -11,7 +11,7 @@ load from any region.)
    - a `.pkg` together with `work.bin` (or the `.rif` file) from your own Vita.
 
    `.rar` and `.7z` do not work. Unpack them first.
-3. Open the app, choose the language (from build 75 on; you can change it later in the settings) and allow file access. It reads the game file and stores your progress.
+3. Open the app, choose the language (you can change it later in the settings) and allow file access. It reads the game file and stores your progress.
 4. Tap your file in the list. Leave the screen open while it unpacks. If it is interrupted, start it again.
 5. When it is done you may delete the original file.
 6. Press Play. The first start takes a little longer, because the shaders are prepared for your GPU. Later starts are quick.
@@ -35,20 +35,19 @@ Settings > DLC. Add your own DLC as `.zip` or `.pkg`; several at once is fine. I
 
 ## Updating
 
-From build 74 on the app looks for updates by itself when it starts. Choose *Update* and it downloads and installs the new build, or *Later* to play
-first. Android asks once for permission to install.
-From 1.0 on you can also press *Settings > Screen > Check* while the game is open; the game closes for it, so save first.
+The app looks for updates by itself when it starts. Choose *Update* and it downloads and installs the new version, or *Later* to play first. Android
+asks once for permission to install. You can also press *Settings > Screen > Check* while the game is open; the game closes for it, so save first.
 
-**The app has a new name in the system** (`com.aot.vitport`) since 27 December 2026. Android takes it for a second app, so it moves over once:
+By hand: install the new APK over the old one. Game data, saves, layouts and mods stay.
 
-1. Open the version you have and choose *Update*. The old app then offers to move. Choose *Move*; it installs the new app and opens it.
-2. Allow file access once more. Button places, gamepad, language and GPU drivers are taken over.
-3. Android asks to remove the old version. Say yes when your save shows up. Never delete the folder `Attack on Titan Recomp`: the game and your saves are in it.
+### From a test version
 
-Builds before 74 cannot update themselves. Install `AOT-Recomp-1.0.0-pindah.apk` from the release over the old one, open it, and go on from step 1 at *Move*.
+Test versions, and the 1.0.0 of 26 December, had another name in the system, so Android takes this one for a second app. Open the old one and choose
+*Update*, then *Move*. It installs the new app, and button places, gamepad, language and GPU drivers go along. Allow file access once more. When your save
+shows up, say yes to removing the old version.
 
-By hand: installing `AOT-Recomp-1.0.0.apk` beside the old version works too. The save and mods are used as they are, but without the step above the buttons have to
-be placed again.
+If the old one has no *Update*, install the [update helper](https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/tag/update-helper) over it and open that.
 
-The game lives in the folder `Attack on Titan Recomp` of your storage. Builds before 74 called it `AOT_PCSE00812`; it is renamed at the first start,
-nothing is copied again.
+Never delete the folder `Attack on Titan Recomp`: the game and your saves are in it.
+
+The game lives in the folder `Attack on Titan Recomp` of your storage. Old test versions called it `AOT_PCSE00812`; it is renamed at the first start.
