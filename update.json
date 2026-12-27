@@ -1,10 +1,22 @@
 {
- "version": "1.0.1",
- "code": 82,
+ "version": "1.0.2",
+ "code": 83,
  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/update-helper/AOT-Recomp-update-helper.apk",
- "size": 28642963,
- "sha256": "5a84109eeaadaddf46e75733b819b11d5dfe965cdeb9d64bf6604e932860e9cd",
+ "size": 28642743,
+ "sha256": "88423dece87a90f850153c7f5f4971a4e627aeb0b05d20b0b0ba8f03471cbf13",
  "notes": [
+  {
+   "code": 83,
+   "version": "1.0.2",
+   "id": [
+    "Karakter yang badannya hilang (tinggal rambut) di Snapdragon dengan driver lama: gambarnya kembali ke cara versi 0.7.",
+    "Di HP itu, shader disiapkan ulang sekali saat pertama dibuka. Bisa beberapa menit."
+   ],
+   "en": [
+    "Characters missing their body (only hair left) on Snapdragon phones with an older driver: drawn the way version 0.7 did again.",
+    "Those phones prepare their shaders once more at the first start. This can take a few minutes."
+   ]
+  },
   {
    "code": 82,
    "version": "1.0.1",
@@ -77,10 +89,10 @@
   }
  ],
  "baru": {
-  "version": "1.0.1",
-  "code": 82,
-  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.1/AOT-Recomp-1.0.1.apk",
-  "size": 28642951,
-  "sha256": "b726d1eaad71259fab5557fed1b3a41d33acf569045def73c606c9210b6b9cc5"
+  "version": "1.0.2",
+  "code": 83,
+  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.2/AOT-Recomp-1.0.2.apk",
+  "size": 28642727,
+  "sha256": "662cfed108e064905803ab92a552a0aaacc343f42c036b5b1390806b047c0cab"
  }
 }
