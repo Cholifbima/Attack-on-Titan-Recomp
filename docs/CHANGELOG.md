@@ -5,6 +5,19 @@ confirmed them on the phones concerned.
 
 ## 1.0.0
 
+**(80)** 2026-12-27
+- SD card: the game is now found inside another folder of the card, and DLC packages are looked for in the card's Documents folder too.
+- If the SD card with the game cannot be read, the game says so.
+- Mods: blades, scabbards and ODM gear now have their names from the game, in the game's order.
+- Gamepad: Select opens the Recomp settings. Hold Select to provoke Titans.
+- New FOV button: hold and slide to set how wide you see, 0.5x to 3x. Turn it on in Recomp > Screen.
+- Smooth edges now come in two kinds: FXAA with a percentage, and MSAA 2x or 4x, cleaner but heavier.
+- Swiping in menus: one swipe moves one choice. In long lists, keep dragging up or down to go on.
+- The app has a new name in the system. Saves and settings move over, then the game offers to remove the old version. Do not delete the Attack on Titan Recomp folder.
+- The install screen says which file is missing: `work.bin`.
+- Sound takes a little less of the processor, with the same result.
+- *Unconfirmed on other phones.*
+
 **(79)** 2026-12-26
 - Fixed: a long line from Mikasa's scarf to a fixed place on the map, in the outfit without a jacket.
 - Cloth, and a few effects, are calculated more exactly.

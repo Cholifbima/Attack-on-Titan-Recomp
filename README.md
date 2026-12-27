@@ -72,7 +72,7 @@ This is static recompilation: the game's code was translated by a tool, not rewr
 ## Quick start
 
 1. Download the APK from [Releases](../../releases/latest) and install it.
-2. Put your own game file in the phone's `Download` folder: a `.zip` of the unpacked game, or a `.pkg` with the licence file from your Vita.
+2. Put your own game file in the phone's `Download` folder: a `.zip` of the unpacked game, or a `.pkg` with `work.bin` from your Vita.
 3. Open the app, choose a language and allow file access.
 4. Tap your file and leave the screen open while it unpacks. Then press **Play**.
 
