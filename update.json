@@ -1,10 +1,64 @@
 {
- "version": "1.0.2",
- "code": 83,
+ "version": "1.0.3",
+ "code": 84,
  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/update-helper/AOT-Recomp-update-helper.apk",
- "size": 28642743,
- "sha256": "88423dece87a90f850153c7f5f4971a4e627aeb0b05d20b0b0ba8f03471cbf13",
+ "size": 28682315,
+ "sha256": "a84f636d811197c0e3c8b47d71a1dafff548adba738c2a22a60920602dbf4fa5",
  "notes": [
+  {
+   "code": 84,
+   "version": "1.0.3",
+   "id": [
+    "Suara tidak lagi hilang sesudah menerima telepon atau mengganti headset saat game di latar belakang.",
+    "File game yang rusak di penyimpanan sekarang diberitahukan, dan ekstrak ulang benar-benar menggantinya. Dulu: layar hitam atau crash tanpa penjelasan.",
+    "Layar gelap terus saat memuat atau menyimpan save di sebagian HP: diperbaiki. Sekarang ada tulisan \"Game tersimpan\" dan \"Simpanan dimuat\".",
+    "Suara lebih jernih: angin, daun, dan langkah kaki dari kejauhan tidak lagi kekerasan, dan volume tidak lagi naik turun sendiri. Campurannya sekarang mengikuti game aslinya, dengan efek 30% lebih pelan.",
+    "Teks ucapan tiga baris tidak lagi bertumpuk kalau posisinya digeser di Edit layout.",
+    "Tombol Kembali yang tidak berfungsi di layar rute ekspedisi dihapus. Keluarnya lewat Fall Back.",
+    "Suara kresek: penyangga suara di HP dibuat lebih besar, dan membesar sendiri kalau suaranya masih telat.",
+    "Analog kiri selalu terlihat, juga di atas foto karakter.",
+    "File game di SD card: hasil ekstraknya disimpan di SD card juga kalau ruangnya cukup. Bisa diganti sebelum mulai.",
+    "Kotak achievement: judul panjang tidak terpotong lagi, dan tidak lagi digambar lewat GPU (berkedip di sebagian HP).",
+    "HP terlalu panas: game menawarkan pindah ke 30 FPS saat di camp atau menu utama.",
+    "Game tidak lagi ikut menunggu layar di tiap frame, supaya prosesor tidak dipacu tanpa perlu. Kualitas gambar tetap.",
+    "Main di 30 FPS: layar 90/120 Hz sekarang ikut turun ke 60 Hz, lebih hemat baterai.",
+    "Video dan gambar game tidak lagi muncul di galeri, termasuk yang sudah telanjur masuk.",
+    "Nama pengaturan dan isi log sekarang berbahasa Inggris. Pengaturan lamamu tetap terpakai.",
+    "Jual atau beli barang: ada tombol Kurangi, Tambah, dan OK saat memilih jumlah.",
+    "Edit layout: wajah anggota skuad pertama ikut bergeser bersama yang lain.",
+    "File game gagal diekstrak: pesannya menyebut sebabnya (terpotong, rusak, atau penyimpanan penuh).",
+    "Tombol Pancing Titan sekarang ada di layar saat battle. Letaknya bisa digeser di Edit layout.",
+    "Gamepad: Select sekarang langsung untuk gesture dan Pancing Titan, seperti di game aslinya. Pengaturan dibuka dengan tombol Home, atau L3 dan R3 bersamaan.",
+    "60 FPS: guncangan kamera saat Titan menghentak atau kamu diserang tidak lagi dua kali lebih cepat. Dulu Titan kecil di kejauhan terlihat kejang.",
+    "Mod seluruh badan: wajah dan bagian lain dari mod tidak lagi muncul di pakaian yang bukan miliknya.",
+    "HP dengan GPU PowerVR yang salah membaca tekstur (gambar hitam atau rusak): sekarang terdeteksi sendiri dan diganti format lain."
+   ],
+   "en": [
+    "Sound no longer stays silent after a phone call or after changing headphones while the game was in the background.",
+    "A damaged game file is now reported, and unpacking again really replaces it. Before: a black screen or a crash without a word.",
+    "Dark screen that never ended while loading or saving on some phones: fixed. A short notice now says \"Game saved\" and \"Save loaded\".",
+    "Clearer sound: wind, leaves and footsteps far away are no longer too loud, and the volume no longer rises and falls by itself. The mix now follows the original game, with effects 30% quieter.",
+    "Three-row speech no longer overlaps itself when it was moved in the layout editor.",
+    "The Back button that did nothing on the expedition route screen is gone. The way out is Fall Back.",
+    "Crackling sound: the phone's sound buffer is larger, and still grows by itself when sound comes late.",
+    "The left stick is always visible, over the character's portrait too.",
+    "Game file on an SD card: it is unpacked to the SD card too if there is room. You can change that before it starts.",
+    "Achievement notice: long names are no longer cut off, and the GPU no longer draws it (it flickered on some phones).",
+    "Phone too hot: the game offers 30 FPS when you are in the camp or the main menu.",
+    "The game no longer waits for the screen in every frame, so the processor is not pushed without need. Picture quality stays the same.",
+    "Playing at 30 FPS: 90/120 Hz screens now go down to 60 Hz too, which saves battery.",
+    "The game's videos and pictures no longer show in the gallery, including those already there.",
+    "Setting names and the log are in English now. Your existing settings are kept.",
+    "Selling or buying: Less, More and OK buttons while you choose how many.",
+    "Layout editor: the first squad member's face moves together with the others.",
+    "Unpacking the game file failed: the message says why (cut short, damaged, or storage full).",
+    "A Provoke Titans button is now on the screen in battle. It can be moved in the layout editor.",
+    "Gamepad: Select is now the game's own gesture and Provoke Titans button. The settings open with Home, or with L3 and R3 together.",
+    "60 FPS: the camera shake when a Titan stomps or an attack lands is no longer twice as fast. Small Titans far away seemed to have a fit.",
+    "Whole-body mods: the mod's face and other pieces no longer show up on outfits they do not belong to.",
+    "Phones whose PowerVR GPU reads textures wrong (black or broken picture): now noticed by the game, which uses another format."
+   ]
+  },
   {
    "code": 83,
    "version": "1.0.2",
@@ -89,10 +143,10 @@
   }
  ],
  "baru": {
-  "version": "1.0.2",
-  "code": 83,
-  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.2/AOT-Recomp-1.0.2.apk",
-  "size": 28642727,
-  "sha256": "662cfed108e064905803ab92a552a0aaacc343f42c036b5b1390806b047c0cab"
+  "version": "1.0.3",
+  "code": 84,
+  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.3/AOT-Recomp-1.0.3.apk",
+  "size": 28682299,
+  "sha256": "33c2d2c1a30675cbf0ca1f43ee11ccb33a61beab746182e05cbc2860e238dd78"
  }
 }
