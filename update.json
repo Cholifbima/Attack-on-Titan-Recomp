@@ -1,10 +1,50 @@
 {
- "version": "1.0.3",
- "code": 84,
+ "version": "1.0.4",
+ "code": 86,
  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/update-helper/AOT-Recomp-update-helper.apk",
- "size": 28682315,
- "sha256": "a84f636d811197c0e3c8b47d71a1dafff548adba738c2a22a60920602dbf4fa5",
+ "size": 28706963,
+ "sha256": "f37b03a4b4110c6ca00b8c3ad1ebe8fc25d5cbd5e9d035a134d7b169b24d2e33",
  "notes": [
+  {
+   "code": 86,
+   "version": "1.0.4",
+   "id": [
+    "Keluar dari game: layar HP ditegakkan dulu dan bilah sistem dikembalikan, supaya layar utama HP tidak berantakan sesudahnya.",
+    "Patah-patah singkat yang berulang tiap 10 detik di sebagian HP diperbaiki. Pertarungan juga tidak lagi tersendat saat trofi didapat.",
+    "Guncangan kamera saat Titan menghentak atau kamu menyerang jauh lebih lembut. Badan Titan yang meloncat sekejap saat ganti gerakan juga diredam.",
+    "Kotak pertanyaan dan pemberitahuan di camp tidak lagi berkedip.",
+    "Asap sinyal minta bantuan sekarang hijau seperti aslinya. Dulu kuning atau hitam.",
+    "Suara tidak lagi mati total di tengah main di sebagian HP.",
+    "Baris item tidak lagi terpencar kalau ukuran atau posisi HUD diubah.",
+    "Hasil misi: tombol Kembali yang tidak berfungsi diganti tombol Lewati. Ketuk bagian kosong di samping daftar juga lanjut.",
+    "File game yang hilang atau terpotong sekarang diberitahukan. Dulu game crash saat mulai main, atau macet di video.",
+    "Crash sesekali di camp saat main lama: diperbaiki.",
+    "Mode Titan: tombolnya tetap tombol Titan selama jadi Titan. Dulu kembali ke tombol manusia saat ada dialog.",
+    "Main di 30 FPS: layar 90/120 Hz langsung diminta turun ke 60 Hz, supaya baterai lebih hemat.",
+    "Di camp, karakter berhenti lari begitu stik dilepas, walau tombol lari masih ditahan.",
+    "Armin: petunjuk perintah tempur kini menyebut langkahnya, yaitu kunci Titan dulu, baru ketuk tombol Aksi.",
+    "Kuda rekan yang berjalan di tempat karena tertahan tembok rendah dibantu melewatinya sesudah 4 detik, supaya misi tidak macet.",
+    "Simpan game: kalau folder game tidak bisa ditulis, save disimpan di memori HP dan tetap terbaca. Pesan gagal menyimpan kini menyebut sebabnya."
+   ],
+   "en": [
+    "Leaving the game: the screen is turned upright and the system bars come back first, so that the home screen of the phone does not end up scrambled.",
+    "Fixed the short stutter that came back every 10 seconds on some phones. Fights no longer hitch when a trophy is won.",
+    "The camera shake when a Titan stomps or you attack is much softer. A Titan's body leaping for an instant when his movement changes is damped too.",
+    "Questions and notices in the camp no longer flicker.",
+    "The smoke signal asking for help is green again, as in the original. It was yellow or black.",
+    "Sound no longer dies completely during play on some phones.",
+    "The item row no longer falls apart when the HUD is resized or moved.",
+    "Mission results: the Back button that did nothing is now Skip. A tap on the empty part beside the list goes on too.",
+    "A game file that is missing or cut short is now reported. Before, the game crashed when starting to play, or froze at a video.",
+    "A rare crash in the camp after long play is fixed.",
+    "Titan form: the buttons stay those of a Titan the whole time. They went back to the human ones while someone was speaking.",
+    "Playing at 30 FPS: a 90 or 120 Hz screen is asked to go down to 60 Hz right away, to save battery.",
+    "In the camp the character stops as soon as the stick is let go, even while the sprint button is still held.",
+    "Armin: the hint for combat orders now names the steps: lock on to a Titan first, then tap the Action button.",
+    "A companion's horse that walks on the spot against a low wall is helped over it after 4 seconds, so that the mission does not get stuck.",
+    "Saving: when the game folder cannot be written to, the save goes to the storage of the phone and is still found. A failed save now says why."
+   ]
+  },
   {
    "code": 84,
    "version": "1.0.3",
@@ -143,10 +183,10 @@
   }
  ],
  "baru": {
-  "version": "1.0.3",
-  "code": 84,
-  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.3/AOT-Recomp-1.0.3.apk",
-  "size": 28682299,
-  "sha256": "33c2d2c1a30675cbf0ca1f43ee11ccb33a61beab746182e05cbc2860e238dd78"
+  "version": "1.0.4",
+  "code": 86,
+  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.4/AOT-Recomp-1.0.4.apk",
+  "size": 28706951,
+  "sha256": "86e10b7194c4117882c9979f06d5dc8d151246a832f6cce4ed7cca6549e87311"
  }
 }
