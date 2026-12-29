@@ -1,10 +1,36 @@
 {
- "version": "1.0.4",
- "code": 86,
+ "version": "1.0.5",
+ "code": 93,
  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/update-helper/AOT-Recomp-update-helper.apk",
- "size": 28706963,
- "sha256": "f37b03a4b4110c6ca00b8c3ad1ebe8fc25d5cbd5e9d035a134d7b169b24d2e33",
+ "size": 28753811,
+ "sha256": "76c2c82e198fbcf3efb2b200b9a75b7dc70155523153d6e0861fac5ff7ce6994",
  "notes": [
+  {
+   "code": 93,
+   "version": "1.0.5",
+   "id": [
+    "Crash di tengah misi yang muncul sejak 1.0.4: diperbaiki. Ini crash yang paling sering dilaporkan.",
+    "Lebih ringan: kerja prosesor untuk menggambar dikurangi, dan orang di kejauhan digambar dengan bentuk yang lebih sederhana. Dari dekat tidak berubah.",
+    "Filter warna sekarang lebih ringan untuk GPU.",
+    "Atap dan tanah tidak lagi bergoyang saat kamera digeser di layar lebar.",
+    "Tombol di layar tidak lagi mengecil sendiri sesudah kembali dari aplikasi lain.",
+    "Macet di akhir video: game sekarang lanjut sendiri sesudah beberapa detik.",
+    "Suara yang hilang sesudah kembali dari latar belakang di sebagian HP: game sekarang membuka ulang suaranya.",
+    "Bantuan untuk kuda rekan yang tersangkut tidak lagi mengangkat kuda yang memang sedang diam.",
+    "Layar Mod: pipi Mikasa tidak lagi berlubang."
+   ],
+   "en": [
+    "Fixed the crash during missions that came with 1.0.4. It was the one reported most.",
+    "Lighter: less processor work for drawing, and people far away are drawn with simpler shapes. Up close nothing changes.",
+    "The color filter now costs the GPU less.",
+    "Roofs and ground no longer sway when the camera turns on wide screens.",
+    "The buttons on the screen no longer shrink by themselves after coming back from another app.",
+    "Stuck at the end of a video: the game now goes on by itself after a few seconds.",
+    "Sound that was gone after coming back from the background on some phones: the game now opens its sound again.",
+    "The help for a companion's stuck horse no longer lifts horses that are simply standing still.",
+    "Mod screen: Mikasa's cheek no longer has a hole."
+   ]
+  },
   {
    "code": 86,
    "version": "1.0.4",
@@ -183,10 +209,10 @@
   }
  ],
  "baru": {
-  "version": "1.0.4",
-  "code": 86,
-  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.4/AOT-Recomp-1.0.4.apk",
-  "size": 28706951,
-  "sha256": "86e10b7194c4117882c9979f06d5dc8d151246a832f6cce4ed7cca6549e87311"
+  "version": "1.0.5",
+  "code": 93,
+  "apk": "https://github.com/Cholifbima/Attack-on-Titan-Recomp/releases/download/v1.0.5/AOT-Recomp-1.0.5.apk",
+  "size": 28753799,
+  "sha256": "ab01e716a430aeed1216a3995db48208cc86194fc9b2bed3c706c6ebd1ff0af9"
  }
 }
